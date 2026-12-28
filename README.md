@@ -4,6 +4,11 @@ A dated record of building CrediSkill and the journey behind it, by Joseph C. Ug
 
 CrediSkill helps people show evidence of what they can do. This is my own evidence.
 
+## Entries
+
+- 28 December 2026: [A score you cannot buy](entries/2026-12-28-a-score-you-cannot-buy.md)
+- 28 December 2026: [Why I'm keeping this record](entries/2026-12-28-why-im-keeping-this-record.md)
+
 ## How I keep it
 
 - Entries are dated the day they are written. Anything about earlier months is marked "Looking back".
