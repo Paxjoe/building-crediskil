@@ -4,6 +4,13 @@ A dated record of building CrediSkill and the journey behind it, by Joseph C. Ug
 
 CrediSkill helps people show evidence of what they can do. This is my own evidence.
 
+## What I'm working towards
+
+- Finish checking the dates and sources in my first CrediSkill articles, then publish the ones I can stand behind.
+- Build the first version of CrediSkill, with one rule in place from the start: nobody can pay for a better score.
+
+Last updated: 28 December 2026
+
 ## Entries
 
 - 28 December 2026: [A score you cannot buy](entries/2026-12-28-a-score-you-cannot-buy.md)
