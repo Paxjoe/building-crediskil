@@ -6,6 +6,8 @@ On 24 December, I settled a rule for CrediSkill that I don't intend to change: n
 
 CrediSkill isn't live yet, and it isn't making money. I wanted this rule written down before either of those things happens.
 
+> **Correction, 29 December 2026:** I wrote that CrediSkill isn't live yet. That was not accurate. An early beta is open and people can create an account, but it is still being built and has not fully launched.
+
 The reason is simple. The CrediSkill Score is meant to reflect the strength of the evidence behind someone's skills. If money could move it, it would tell you what a person could afford, not what they can do. That would shut out the same people I started this for.
 
 CrediSkill still has to earn money to last. But whatever people pay for, it won't be a better result.
